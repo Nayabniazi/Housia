@@ -58,7 +58,7 @@ export function CaptureForm() {
               </p>
               
               <a 
-                href="https://wa.me/524772492828?text=Hola,%20ya%20envi%C3%A9%20mis%20datos%20en%20el%20formulario.%20Quiero%20conocer%20m%C3%A1s%20sobre%20los%20planes%20de%20log%C3%ADstica."
+                href="https://wa.me/541157056380?text=Hola,%20ya%20envi%C3%A9%20mis%20datos%20en%20el%20formulario.%20Quiero%20conocer%20m%C3%A1s%20sobre%20los%20planes%20de%20log%C3%ADstica."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="mt-6 inline-flex w-full items-center justify-center rounded-md bg-[#25D366] px-8 py-4 text-base font-bold text-white shadow-lg transition-all hover:bg-[#20bd5a] hover:scale-105"

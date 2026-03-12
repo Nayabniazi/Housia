@@ -3,7 +3,7 @@ import Link from "next/link";
 export function WhatsAppWidget() {
   return (
     <Link
-      href="https://wa.me/524772492828?text=Hola,%20vi%20su%20tratamiento%20de%20C%C3%A9lulas%20Madre%20y%20me%20gustar%C3%ADa%20m%C3%A1s%20informaci%C3%B3n%20para%20mi%20mascota."
+      href="https://wa.me/541157056380?text=Hola,%20vi%20sus%20servicios%20de%20log%C3%ADstica%20y%20me%20gustar%C3%ADa%20más%20informaci%C3%B3n."
       target="_blank"
       rel="noopener noreferrer"
       className="fixed bottom-6 right-6 z-50 flex h-16 w-16 items-center justify-center rounded-full bg-[#25D366] text-white shadow-2xl transition-transform hover:scale-110 hover:bg-[#20bd5a]"
