@@ -28,10 +28,10 @@ export function MedicalEvaluation() {
   ];
 
   return (
-    <section id="why-us" className="py-24 bg-white">
+    <section id="why-us" className="py-24 bg-slate-50">
       <div className="container mx-auto px-4 md:px-6">
         <div className="text-center mb-16">
-          <h2 className="text-4xl font-bold tracking-tight text-gray-900 font-display">
+          <h2 className="text-4xl font-bold tracking-tight text-slate-900 font-display">
             ¿Por Qué Nosotros?
           </h2>
         </div>
@@ -45,17 +45,17 @@ export function MedicalEvaluation() {
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ delay: index * 0.1 }}
-                className="rounded-xl bg-gray-50 border border-gray-200 p-8 hover:shadow-lg transition-shadow"
+                className="rounded-xl bg-white border border-slate-200 p-8 hover:shadow-lg transition-shadow"
               >
                 <div className="mb-4 flex justify-center">
                   <div className="rounded-full bg-primary/10 p-3">
                     <Icon className="h-6 w-6 text-primary" />
                   </div>
                 </div>
-                <h3 className="text-lg font-bold text-gray-900 mb-3 text-center">
+                <h3 className="text-lg font-bold text-slate-900 mb-3 text-center">
                   {reason.title}
                 </h3>
-                <p className="text-gray-600 text-center text-sm">
+                <p className="text-slate-600 text-center text-sm">
                   {reason.description}
                 </p>
               </motion.div>

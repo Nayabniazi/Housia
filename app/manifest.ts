@@ -2,8 +2,8 @@ import { MetadataRoute } from 'next';
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: 'LogisOn - Tu Logística en Autopiloto',
-    short_name: 'LogisOn',
+    name: 'HOUSIA - Fulfillment Boutique Tecnificado',
+    short_name: 'HOUSIA',
     description: 'Soluciones de logística automática para Mercado Libre y Tiendanube.',
     start_url: '/',
     display: 'standalone',

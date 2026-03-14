@@ -4,48 +4,68 @@
   --font-display: var(--font-playfair);
   --font-sans: var(--font-inter);
 
-  /* Brand Palette from Image */
-  --color-primary: #437536; /* Forest Green - Darkened for AA Contrast */
+  /* Brand Palette - Updated for Corporate Look */
+  --color-primary: #3b82f6;
+  /* Electric Blue - CTA buttons */
   --color-primary-foreground: #ffffff;
-  
-  --color-secondary: #02327b; /* Dark Royal Blue */
+
+  --color-secondary: #0f172a;
+  /* Midnight Blue - Section backgrounds */
   --color-secondary-foreground: #ffffff;
 
-  --color-accent: #D4AF37; /* Gold */
-  --color-accent-foreground: #203452; /* Dark Blue for contrast on Gold */
-  
-  --color-highlight: #48e120; /* Bright Neon Green */
+  --color-accent: #D4AF37;
+  /* Gold */
+  --color-accent-foreground: #0f172a;
+  /* Dark Blue for contrast on Gold */
 
-  --color-background: #ffffff;
-  --color-foreground: #203452; /* Dark Blue/Grey for text */
-  
-  --color-muted: #f3f4f6;
-  --color-muted-foreground: #6b7280;
-  
+  --color-highlight: #3b82f6;
+  /* Electric Blue */
+
+  --color-background: #f1f5fb;
+  /* Pale Blue-Gray - Main background */
+  --color-foreground: #1e293b;
+  /* Dark gray/blue for text */
+
+  --color-muted: #e2e8f0;
+  --color-muted-foreground: #64748b;
+
   /* Custom Animations */
   --animate-fade-in-up: fade-in-up 0.8s ease-out forwards;
   --animate-fade-in: fade-in 1s ease-out forwards;
   --animate-pulse-slow: pulse-slow 3s infinite;
-  
+
   @keyframes fade-in-up {
     0% {
       opacity: 0;
       transform: translateY(20px);
     }
+
     100% {
       opacity: 1;
       transform: translateY(0);
     }
   }
-  
+
   @keyframes fade-in {
-    0% { opacity: 0; }
-    100% { opacity: 1; }
+    0% {
+      opacity: 0;
+    }
+
+    100% {
+      opacity: 1;
+    }
   }
-  
+
   @keyframes pulse-slow {
-    0%, 100% { opacity: 1; }
-    50% { opacity: 0.8; }
+
+    0%,
+    100% {
+      opacity: 1;
+    }
+
+    50% {
+      opacity: 0.8;
+    }
   }
 
   @keyframes shine {
@@ -67,8 +87,14 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   font-family: var(--font-playfair), serif;
   font-weight: 700;
-  color: #203452; /* Enforce brand text color on headings */
+  color: #1e293b;
+  /* Dark text for headings */
 }

@@ -19,11 +19,11 @@ export function EmpathyMirror() {
   ];
 
   return (
-    <section id="pain-points" className="bg-gray-50 py-20">
+    <section id="pain-points" className="bg-slate-100 py-20">
       <div className="container mx-auto px-4 md:px-6">
         <div className="mx-auto max-w-3xl text-center">
           <Reveal width="100%" type="fade-down">
-            <h2 className="mb-12 text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl font-display">
+            <h2 className="mb-12 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl font-display">
               Gestionar la logística manual es la <br />
               Parte Más Difícil para Cualquier E-commerce.
             </h2>
@@ -38,14 +38,14 @@ export function EmpathyMirror() {
                   <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-red-100 text-red-600">
                     <item.icon className="h-5 w-5" />
                   </div>
-                  <p className="text-lg font-medium text-gray-700">{item.text}</p>
+                  <p className="text-lg font-medium text-slate-700">{item.text}</p>
                 </div>
               </StaggerItem>
             ))}
           </Stagger>
 
           <Reveal width="100%" delay={0.5} type="fade">
-            <p className="mt-10 text-center text-gray-500">
+            <p className="mt-10 text-center text-slate-600">
               Esto no es solo &quot;crecer&quot;. Es una necesidad operativa que requiere un especialista en logística.
             </p>
           </Reveal>

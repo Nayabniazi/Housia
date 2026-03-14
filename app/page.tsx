@@ -1,5 +1,8 @@
 import { Hero } from "@/components/landing/Hero";
 import { EmpathyMirror } from "@/components/landing/EmpathyMirror";
+import { Integrations } from "@/components/landing/Integrations";
+import { ScannerSection } from "@/components/landing/ScannerSection";
+import { PackingSection } from "@/components/landing/PackingSection";
 import dynamic from 'next/dynamic';
 import { CaptureForm } from "@/components/landing/CaptureForm";
 import { WhatsAppWidget } from "@/components/landing/WhatsAppWidget";
@@ -22,18 +25,18 @@ const Authority = dynamic(() => import('@/components/landing/Authority').then(mo
 
 export default function LandingPage() {
   return (
-    <main className="min-h-screen bg-white">
+    <main className="min-h-screen bg-gradient-to-b from-blue-50 via-slate-50 to-white">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "LogisticsService",
-            "name": "LogisOn - Tu Logística en Autopiloto",
+            "name": "HOUSIA - Tu Logística Técnificada",
             "description": "Soluciones de logística automática para vendedores de Mercado Libre y Tiendanube. Housing, picking y packing especializado con integración 100% automática.",
-            "image": "https://logison.mx/images/logo.jpg",
-            "@id": "https://logison.mx",
-            "url": "https://logison.mx",
+            "image": "https://housia.com/images/logo.jpg",
+            "@id": "https://housia.com",
+            "url": "https://housia.com",
             "telephone": "+524772492828",
             "address": {
               "@type": "PostalAddress",
@@ -50,8 +53,8 @@ export default function LandingPage() {
               }
             ],
             "sameAs": [
-              "https://www.facebook.com/logison", 
-              "https://www.instagram.com/logison"
+              "https://www.facebook.com/housia",
+              "https://www.instagram.com/housia"
             ]
           })
         }}
@@ -59,7 +62,10 @@ export default function LandingPage() {
       {/* Critical Path: Loaded Immediately */}
       <Hero />
       <EmpathyMirror />
-      
+      <Integrations />
+      <ScannerSection />
+      <PackingSection />
+
       {/* Deferred Loading */}
       <ScienceMechanism />
       <MedicalEvaluation />
@@ -68,11 +74,11 @@ export default function LandingPage() {
       <Authority />
       <CaptureForm />
       <WhatsAppWidget />
-      
+
       {/* Simple Footer */}
-      <footer className="bg-secondary border-t border-white/10 py-12 text-center text-white/60 text-sm">
+      <footer className="bg-slate-900 border-t border-slate-700 py-12 text-center text-slate-300 text-sm">
         <div className="container mx-auto px-4">
-          <p>© {new Date().getFullYear()} LogisOn - Tu Logística en Autopiloto. Todos los derechos reservados.</p>
+          <p>© {new Date().getFullYear()} HOUSIA - Fulfillment Boutique Tecnificado. Todos los derechos reservados.</p>
         </div>
       </footer>
     </main>

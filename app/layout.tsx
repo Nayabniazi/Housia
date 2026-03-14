@@ -17,13 +17,13 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://logison.mx'),
-  title: "LogisOn - Tu Logística en Autopiloto | Mercado Libre y Tiendanube",
+  metadataBase: new URL('https://housia.com'),
+  title: "HOUSIA - Fulfillment Boutique Tecnificado | Mercado Libre y Tiendanube",
   description: "Soluciones de logística automática para vendedores de Mercado Libre y Tiendanube. Housing, picking y packing especializado con integración 100% automática.",
   keywords: ["Logística Mercado Libre", "Almacenamiento Tiendanube", "Picking y Packing", "Housing Logístico", "Logística E-commerce México", "Automación Inventario"],
-  authors: [{ name: "LogisOn - Logística Automática" }],
-  creator: "LogisOn",
-  publisher: "LogisOn",
+  authors: [{ name: "HOUSIA - Fulfillment Tecnificado" }],
+  creator: "HOUSIA",
+  publisher: "HOUSIA",
   robots: {
     index: true,
     follow: true,
@@ -36,10 +36,10 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "LogisOn - Tu Logística en Autopiloto",
+    title: "HOUSIA - Fulfillment Boutique Tecnificado",
     description: "Crece sin límites. Soluciones logísticas automáticas para tu e-commerce.",
-    url: 'https://logison.mx',
-    siteName: 'LogisOn',
+    url: 'https://housia.com',
+    siteName: 'HOUSIA',
     locale: 'es_MX',
     type: 'website',
     images: [
@@ -53,12 +53,12 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: "LogisOn - Tu Logística en Autopiloto",
+    title: "HOUSIA - Fulfillment Boutique Tecnificado",
     description: "Soluciones logísticas automáticas para Mercado Libre y Tiendanube.",
     images: ['/images/hero-image.jpg'],
   },
   alternates: {
-    canonical: 'https://logison.mx',
+    canonical: 'https://housia.com',
   },
   icons: {
     icon: '/images/favicon.png',

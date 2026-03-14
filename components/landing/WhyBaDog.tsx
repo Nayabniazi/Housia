@@ -24,10 +24,10 @@ export function WhyBaDog() {
   ];
 
   return (
-    <section id="why-logistics" className="py-24 bg-gray-50">
+    <section id="why-logistics" className="py-24 bg-slate-100">
       <div className="container mx-auto px-4 md:px-6">
         <div className="text-center mb-16">
-          <h2 className="text-4xl font-bold tracking-tight text-gray-900 font-display">
+          <h2 className="text-4xl font-bold tracking-tight text-slate-900 font-display">
             Tu Logística en Piloto Automático
           </h2>
         </div>
@@ -41,13 +41,13 @@ export function WhyBaDog() {
                 initial={{ opacity: 0, x: -20 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 transition={{ delay: index * 0.1 }}
-                className="flex gap-4 items-start rounded-lg bg-white p-6 border border-gray-200"
+                className="flex gap-4 items-start rounded-lg bg-white p-6 border border-slate-200"
               >
-                <div className="rounded-lg bg-primary/10 p-3 shrink-0">
-                  <Icon className="h-6 w-6 text-primary" />
+                <div className="rounded-lg bg-blue-100 p-3 shrink-0">
+                  <Icon className="h-6 w-6 text-blue-600" />
                 </div>
                 <div>
-                  <h3 className="font-semibold text-gray-900">
+                  <h3 className="font-semibold text-slate-900">
                     {feature.title}
                   </h3>
                 </div>
